@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Taylor Swift | Official Fan Page</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+
+  --cream: #fffaf3;
+
+  --pink: #f2dce0;
+
+  --rose: #bd7d8b;
+
+  --wine: #632c40;
+
+  --text: #49333a;
+
+}
+
+* {
+
+  box-sizing: border-box;
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  background: var(--cream);
+
+  color: var(--text);
+
+  font-family: 'Cairo', sans-serif;
+
+}
+
+header {
+
+  background: rgba(255,250,243,.95);
+
+  padding: 18px 8%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+  border-bottom: 1px solid #ead5d9;
+
+}
+
+.logo {
+
+  color: var(--wine);
+
+  font-family: 'Playfair Display', serif;
+
+  font-size: 23px;
+
+  font-weight: bold;
+
+}
+
+nav a {
+
+  text-decoration: none;
+
+  color: var(--text);
+
+  margin: 0 9px;
+
+  font-size: 14px;
+
+  transition: .3s;
+
+}
+
+nav a:hover {
+
+  color: var(--rose);
+
+}
+
+.hero {
+
+  min-height: 510px;
+
+  padding: 100px 8%;
+
+  text-align: center;
+
+  background: linear-gradient(135deg,#f8e9e8,#fffaf3,#ead1d8);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  animation: appear 1.2s ease;
+
+}
+
+.ornament {
+
+  color: var(--rose);
+
+  font-size: 25px;
+
+  letter-spacing: 12px;
+
+}
+
+.hero h1 {
+
+  font-family: 'Playfair Display', serif;
+
+  direction: ltr;
+
+  font-size: clamp(42px,8vw,78px);
+
+  color: var(--wine);
+
+  margin: 15px 0;
+
+  text-shadow: 2px 3px 0 #ffffff;
+
+}
+
+.hero p {
+
+  font-size: 17px;
+
+  max-width: 600px;
+
+  line-height: 2;
+
+}
+
+.hero button {
+
+  background: var(--wine);
+
+  color: white;
+
+  border: none;
+
+  border-radius: 30px;
+
+  padding: 13px 30px;
+
+  font-family: inherit;
+
+  cursor: pointer;
+
+  margin-top: 18px;
+
+  transition: .3s;
+
+}
+
+.hero button:hover {
+
+  transform: translateY(-5px);
+
+  background: var(--rose);
+
+}
+
+section {
+
+  padding: 75px 9%;
+
+}
+
+.section-title {
+
+  text-align: center;
+
+  color: var(--wine);
+
+  font-size: 30px;
+
+  margin-bottom: 12px;
+
+}
+
+.subtitle {
+
+  text-align: center;
+
+  color: #98737d;
+
+  margin-bottom: 40px;
+
+}
+
+.about {
+
+  background: white;
+
+  text-align: center;
+
+}
+
+.about-box {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  padding: 30px;
+
+  background: #fff8f6;
+
+  border: 1px solid #f0dce0;
+
+  border-radius: 22px;
+
+  line-height: 2.2;
+
+  box-shadow: 0 8px 25px #632c4010;
+
+}
+
+.cards {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+
+  gap: 22px;
+
+}
+
+.card {
+
+  background: white;
+
+  padding: 27px 20px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  border: 1px solid #efdce0;
+
+  box-shadow: 0 7px 20px #632c4010;
+
+  transition: .35s;
+
+}
+
+.card:hover {
+
+  transform: translateY(-9px);
+
+  box-shadow: 0 14px 25px #632c4020;
+
+}
+
+.card .symbol {
+
+  font-size: 35px;
+
+  margin-bottom: 10px;
+
+}
+
+.card h3 {
+
+  color: var(--wine);
+
+}
+
+.timeline {
+
+  max-width: 750px;
+
+  margin: auto;
+
+  border-right: 3px solid var(--pink);
+
+  padding-right: 25px;
+
+}
+
+.event {
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  margin-bottom: 20px;
+
+  position: relative;
+
+  box-shadow: 0 5px 18px #632c4010;
+
+}
+
+.event::before {
+
+  content: "✦";
+
+  position: absolute;
+
+  right: -37px;
+
+  color: var(--rose);
+
+  font-size: 19px;
+
+}
+
+.year {
+
+  color: var(--rose);
+
+  font-weight: bold;
+
+}
+
+.achievements {
+
+  background: #f7e9e9;
+
+}
+
+.number {
+
+  font-family: 'Playfair Display',serif;
+
+  font-size: 42px;
+
+  color: var(--wine);
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 35px;
+
+  background: var(--wine);
+
+  color: white;
+
+}
+
+footer span {
+
+  color: #f3cbd4;
+
+}
+
+@keyframes appear {
+
+  from {opacity:0; transform:translateY(25px);}
+
+  to {opacity:1; transform:translateY(0);}
+
+}
+
+@media(max-width:600px) {
+
+  header {
+
+    flex-direction: column;
+
+    gap: 12px;
+
+  }
+
+  nav a {
+
+    margin: 0 5px;
+
+    font-size: 12px;
+
+  }
+
+  section {
+
+    padding: 55px 6%;
+
+  }
+
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">✦ Taylor Swift</div>
+
+  <nav>
+
+  <ul>
+
+    <li><a href="#about">نبذة</a></li>
+
+    <li><a href="#career">المسيرة</a></li>
+
+    <li><a href="#albums">الألبومات</a></li>
+
+    <li><a href="#awards">الإنجازات</a></li>
+    <a href="#gallery">الصور</a></li>
+
+    <li><a href="contact.html">✧ تواصل معنا</a></li>
+
+  </ul>
+
+</nav>
+
+</header>
+
+<div class="hero">
+
+  <div class="ornament">✧ ♡ ✧</div>
+
+  <h1>Taylor Swift</h1>
+
+  <p>
+
+    رحلة فنية مليئة بالإبداع والنجاح،
+
+    من بدايات موسيقى الكانتري إلى النجومية العالمية.
+
+  </p>
+
+  <button onclick="document.getElementById('about').scrollIntoView()">
+
+    اكتشف قصتها ✦
+
+  </button>
+
+  <div class="ornament">✧ ♡ ✧</div>
+
+</div>
+
+<section class="about" id="about">
+
+  <h2 class="section-title">✧ من هي Taylor Swift؟</h2>
+
+  <p class="subtitle">نبذة تعريفية عن الفنانة</p>
+
+  <div class="about-box">
+
+    تايلور أليسون سويفت مغنية وكاتبة أغانٍ أمريكية،
+
+    وُلدت في 13 ديسمبر 1989 في ولاية بنسلفانيا.
+
+    عُرفت بموهبتها في كتابة الأغاني منذ سن مبكرة،
+
+    واهتمت بالموسيقى والشعر، ثم بدأت رحلتها الفنية
+
+    في موسيقى الكانتري قبل أن تتوسع إلى موسيقى البوب
+
+    وأنواع موسيقية أخرى. وتتميز أعمالها بسرد القصص
+
+    والتعبير عن المشاعر والتجارب الإنسانية.
+
+  </div>
+
+</section>
+
+<section id="career">
+
+  <h2 class="section-title">✧ رحلتها الفنية</h2>
+
+  <p class="subtitle">محطات مهمة في مسيرتها</p>
+
+  <div class="timeline">
+
+    <div class="event">
+
+      <div class="year">2006</div>
+
+      <h3>البداية الفنية</h3>
+
+      <p>أصدرت ألبومها الأول Taylor Swift وبدأ الجمهور يتعرف على موهبتها.</p>
+
+    </div>
+
+    <div class="event">
+
+      <div class="year">2008</div>
+
+      <h3>ألبوم Fearless</h3>
+
+      <p>حقق الألبوم نجاحًا كبيرًا وساعدها على الانتشار عالميًا.</p>
+
+    </div>
+
+    <div class="event">
+
+      <div class="year">2014</div>
+
+      <h3>الانتقال إلى البوب</h3>
+
+      <p>أصدرت ألبوم 1989 الذي مثّل مرحلة جديدة في أسلوبها الموسيقي.</p>
+
+    </div>
+
+    <div class="event">
+
+      <div class="year">2020</div>
+
+      <h3>مرحلة جديدة</h3>
+
+      <p>أصدرت ألبومي Folklore وEvermore بأسلوب موسيقي مختلف.</p>
+
+    </div>
+
+    <div class="event">
+
+      <div class="year">2023 - 2024</div>
+
+      <h3>The Eras Tour</h3>
+
+      <p>قدمت جولة غنائية عالمية استعرضت فيها مراحلها وألبوماتها الفنية.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="albums">
+
+  <h2 class="section-title">✧ أشهر الألبومات</h2>
+
+  <p class="subtitle">أعمال موسيقية صنعت مراحل مختلفة من رحلتها</p>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <div class="symbol">♡</div>
+
+      <h3>Fearless</h3>
+
+      <p>2008</p>
+
+      <p>ألبوم ساعدها على تحقيق شهرة واسعة.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">✿</div>
+
+      <h3>Red</h3>
+
+      <p>2012</p>
+
+      <p>جمع بين موسيقى الكانتري والبوب.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">✧</div>
+
+      <h3>1989</h3>
+
+      <p>2014</p>
+
+      <p>أحد أبرز ألبوماتها في موسيقى البوب.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">❀</div>
+
+      <h3>Folklore</h3>
+
+      <p>2020</p>
+
+      <p>تميز بالأسلوب الهادئ والقصص الموسيقية.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">☾</div>
+
+      <h3>Midnights</h3>
+
+      <p>2022</p>
+
+      <p>حقق نجاحًا كبيرًا وفاز بجائزة ألبوم العام.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">✦</div>
+
+      <h3>The Life of a Showgirl</h3>
+
+      <p>2025</p>
+
+      <p>ألبوم يمثل مرحلة أحدث في مسيرتها الفنية.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="achievements" id="awards">
+
+  <h2 class="section-title">✧ إنجازاتها وجوائزها</h2>
+
+  <p class="subtitle">أرقام تعكس نجاح مسيرتها</p>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <div class="number">14</div>
+
+      <h3>جائزة Grammy</h3>
+
+      <p>حصلت على 14 جائزة غرامي.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="number">4</div>
+
+      <h3>ألبوم العام</h3>
+
+      <p>أول فنانة تفوز بهذه الجائزة أربع مرات.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="number">2023</div>
+
+      <h3>شخصية العام</h3>
+
+      <p>اختارتها مجلة TIME شخصية العام.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2 class="section-title">✧ تأثيرها في الموسيقى</h2>
+  <div class="about-box">
+
+    لم يقتصر تأثير تايلور سويفت على الغناء فقط،
+
+    بل امتد إلى كتابة الأغاني والتجديد الموسيقي
+
+    والتواصل مع جمهورها. وأصبحت مصدر إلهام لكثير
+
+    من الأشخاص بسبب اجتهادها واستمرارها في تطوير
+
+    موهبتها وخوض تجارب فنية متنوعة.
+
+  </div>
+
+</section>
+
+<footer>
+
+  <div>✧ <span>Taylor Swift</span> ✧</div>
+
+  <p>تم إعداد هذا الموقع للتعريف بمسيرة فنية مؤثرة.</p>
+
+  <small>Designed with love ♡</small>
+
+</footer>
+<section class="gallery" id="gallery">
+
+    <h2>✧ Taylor Swift Gallery ✧</h2>
+
+    <p>لحظات وصور مميزة للفنانة تايلور سويفت</p>
+
+    <div class="gallery-container">
+
+       <img src="taylor1.jpe" alt="Taylor Swift">
+
+<img src="taylor2,jpe.jpe" alt="Taylor Swift">
+
+<img src="taylor3.jpe" alt="Taylor Swift">
+
+    </div>
+
+</section>
+
+<style>
+
+.gallery {
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+}
+
+.gallery h2 {
+
+    color: #632c40;
+
+}
+
+.gallery-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+}
+
+.gallery-container img {
+
+    width: 220px;
+
+    height: 280px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    filter: grayscale(100%);
+
+    box-shadow: 0 5px 15px #632c4030;
+
+}
+
+</style>
+</body>
+
+</html> 

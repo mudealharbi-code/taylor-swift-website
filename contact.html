@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Taylor Swift | Contact</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  font-family: Tahoma, Arial, sans-serif;
+
+  background: linear-gradient(135deg, #fffaf3, #f5e1e5);
+
+  color: #49333a;
+
+}
+
+header {
+
+  background: #632c40;
+
+  color: white;
+
+  padding: 22px;
+
+  text-align: center;
+
+}
+
+header h1 {
+
+  direction: ltr;
+
+  font-family: Georgia, serif;
+
+  margin: 0;
+
+}
+
+nav {
+
+  text-align: center;
+
+  padding: 18px;
+
+}
+
+nav a {
+
+  color: #632c40;
+
+  text-decoration: none;
+
+  margin: 0 12px;
+
+  font-weight: bold;
+
+}
+
+nav a:hover {
+
+  color: #bd7d8b;
+
+}
+
+.container {
+
+  max-width: 650px;
+
+  margin: 35px auto;
+
+  padding: 35px;
+
+  background: white;
+
+  border-radius: 22px;
+
+  box-shadow: 0 8px 25px #632c4015;
+
+}
+
+h2 {
+
+  color: #632c40;
+
+  text-align: center;
+
+}
+
+.description {
+
+  text-align: center;
+
+  line-height: 2;
+
+  color: #98737d;
+
+}
+
+label {
+
+  display: block;
+
+  margin: 18px 0 7px;
+
+  font-weight: bold;
+
+}
+
+input, textarea {
+
+  width: 100%;
+
+  padding: 13px;
+
+  border: 1px solid #e5c8d0;
+
+  border-radius: 10px;
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  background: #fffaf8;
+
+}
+
+textarea {
+
+  height: 130px;
+
+  resize: vertical;
+
+}
+
+button {
+
+  width: 100%;
+
+  margin-top: 22px;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 25px;
+
+  background: #632c40;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #bd7d8b;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 25px;
+
+  color: #632c40;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>Taylor Swift ✦</h1>
+
+  <p>Contact Us</p>
+
+</header>
+
+<nav>
+
+  <a href="index.html">الصفحة الرئيسية</a>
+
+  <a href="contact.html">تواصل معنا</a>
+
+</nav>
+
+<div class="container">
+
+  <h2>✧ نموذج التواصل ✧</h2>
+
+  <p class="description">
+
+    يسعدنا استقبال رسائلك وملاحظاتك.
+
+    يمكنك تعبئة النموذج أدناه.
+
+  </p>
+
+  <form onsubmit="event.preventDefault(); alert('تم إرسال النموذج بنجاح!');">
+
+    <label for="name">الاسم الكامل</label>
+
+    <input type="text" id="name"
+
+    placeholder="اكتبي اسمك" required>
+
+    <label for="email">البريد الإلكتروني</label>
+
+    <input type="email" id="email"
+
+    placeholder="example@email.com" required>
+
+    <label for="subject">موضوع الرسالة</label>
+
+    <input type="text" id="subject"
+
+    placeholder="موضوع الرسالة" required>
+
+    <label for="message">الرسالة</label>
+
+    <textarea id="message"
+
+    placeholder="اكتبي رسالتك هنا..." required></textarea>
+
+    <button type="submit">إرسال الرسالة ✧</button>
+
+  </form>
+
+</div>
+
+<footer>
+
+  ✧ Taylor Swift Website ✧
+
+</footer>
+
+</body>
+
+</html>
